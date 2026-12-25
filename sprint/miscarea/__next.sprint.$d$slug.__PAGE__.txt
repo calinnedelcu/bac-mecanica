@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:I[58205,["/bac-mecanica/_next/static/chunks/23gy81t9hz7cu.js","/bac-mecanica/_next/static/chunks/45a1pafsmzgzi.js","/bac-mecanica/_next/static/chunks/0dw8g5z1z8qq5.js","/bac-mecanica/_next/static/chunks/1f6zlvuu0iwof.js","/bac-mecanica/_next/static/chunks/2oeozen39-5tl.js","/bac-mecanica/_next/static/chunks/3nvu45t5afmcg.js"],"SprintRunner"]
+3:I[97367,["/bac-mecanica/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+8:I[97367,["/bac-mecanica/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+9:I[97367,["/bac-mecanica/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+7:X
+19:X
+19:C
+0:{"buildId":"CxVEtRCNBBlnGFVT_Mrwb","data":[{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"def":{"slug":"miscarea","title":"Mișcarea","blurb":"Viteze, accelerații, căderi și grafice.","kind":"grila","questions":8,"windowS":90,"pool":["mi-t-franare","mi-t-tangenta","mi-t-distante-egale","mi-t-varf","mi-t-bile","mi-t-orizontal","mi-t-drum-deplasare","mi-t-xt-orizontal","mi-t-vt-incetinit","mi-t-semne","mi-t-a-scade","mi-t-scalar","mi-t-punct-material","mi-t-vitezometru","mi-t-aceeasi-inaltime","mi-t-trei-mobile","mi-f-acc-medie","mi-f-viteza-medie","mi-f-timp-acc","mi-f-galilei","mi-f-timp-cadere","mi-f-inaltime-maxima","mi-f-jumatati-drum","mi-f-jumatati-timp","mi-f-franare-dublu","mi-f-lege-viteza","mi-f-distanta-din-repaus","mi-f-inaltime-patru","mi-f-intalnire","mi-f-barca","mi-f-aruncat-jos","mi-f-durata-din-raport","mi-u-at2","mi-u-ad","mi-u-radical-hg","mi-u-viteza","mi-u-dv-dt","mi-u-90kmh","mi-u-km-min","mi-u-cea-mai-mare","mi-u-lege-cub","mi-u-lege-coordonata","mi-u-v-pe-x","mi-u-v2-pe-a","mi-u-a-kmh-s","mi-u-nu-e-viteza","mi-u-arie-at","mi-u-ms2-min","mi-u-v2-pe-2d","mi-c-vt-trapez","mi-c-vt-triunghi","mi-c-vt-panta","mi-c-vt-franare","mi-c-vt-dreptunghi","mi-c-vt-raport","mi-c-vt-minute","mi-c-vt-negativ","mi-c-vt-medie","mi-c-vt-doua","mi-c-vt-oprire","mi-c-vt-cu-v0","mi-c-xt-panta","mi-c-xt-medie","mi-c-xt-raport","mi-c-xt-intalnire","mi-c-xt-maxim","mi-c-xt-distanta","mi-c-xt-parabola","mi-c-at-constant","mi-c-at-trepte","mi-c-at-triunghi","mi-c-acc-kmh","mi-c-jumatati","mi-c-treime","mi-c-pauza","mi-c-a-doua-parte","mi-c-distanta-uniform","mi-c-franare","mi-c-reactie","mi-c-timp-din-distanta","mi-c-galilei","mi-c-acc-din-puncte","mi-c-viteze-capete","mi-c-lege-acc","mi-c-sensuri-opuse","mi-c-banda","mi-c-perete","mi-c-raport-viteze","mi-c-secunda-trei","mi-c-cadere-timp","mi-c-cadere-inaltime","mi-c-aruncat-inaltime","mi-c-aruncat-timp","mi-c-aruncat-viteza","mi-c-aruncat-jos","mi-c-balon"]}}],[["$","script","script-0",{"src":"/bac-mecanica/_next/static/chunks/1f6zlvuu0iwof.js","async":true}],["$","script","script-1",{"src":"/bac-mecanica/_next/static/chunks/2oeozen39-5tl.js","async":true}],["$","script","script-2",{"src":"/bac-mecanica/_next/static/chunks/3nvu45t5afmcg.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":"$@6","staleTime":"$7","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L8",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f5f4f0"}]]}],["$","div",null,{"hidden":true,"children":["$","$L9",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sprint: Mișcarea · Aria A"}],["$","meta","1",{"name":"description","content":"Viteze, accelerații, căderi și grafice. 8 întrebări pe timp, cu un bonus care scade la zero în 1:30."}],["$","link","2",{"rel":"manifest","href":"/bac-mecanica/manifest.webmanifest"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"Aria A"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","meta","6",{"property":"og:title","content":"Sprint: Mișcarea · Aria A"}],["$","meta","7",{"property":"og:description","content":"Viteze, accelerații, căderi și grafice. 8 întrebări pe timp, cu un bonus care scade la zero în 1:30."}],["$","meta","8",{"property":"og:image","content":"https://calinnedelcu.github.io/bac-mecanica/opengraph-image.png?e72cd01232510dc0"}],["$","meta","9",{"property":"og:image:type","content":"image/png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Aria A: mecanica la BAC. Un corp pe un plan înclinat, cu forțele care acționează asupra lui."}],"$La","$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14"]}]}]}],"$L15"]}],"isPartial":"$@16","staleTime":"$7","varyParams":null},{"rsc":"$L17","isPartial":"$@18","staleTime":"$7","varyParams":"$19"},{"rsc":"$L1a","isPartial":"$@1b","staleTime":"$7","varyParams":"$19"}],"isUpgradeableISRFallback":false,"a":"$@1c","rootVaryParams":null,"needsRuntimeRequest":"$@1d"}
+1e:I[27201,["/bac-mecanica/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+1f:I[39756,["/bac-mecanica/_next/static/chunks/3fntmmi971322.js"],"default"]
+20:I[37457,["/bac-mecanica/_next/static/chunks/3fntmmi971322.js"],"default"]
+5:null
+a:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+b:["$","meta","14",{"name":"twitter:title","content":"Sprint: Mișcarea · Aria A"}]
+c:["$","meta","15",{"name":"twitter:description","content":"Viteze, accelerații, căderi și grafice. 8 întrebări pe timp, cu un bonus care scade la zero în 1:30."}]
+d:["$","meta","16",{"name":"twitter:image","content":"https://calinnedelcu.github.io/bac-mecanica/opengraph-image.png?e72cd01232510dc0"}]
+e:["$","meta","17",{"name":"twitter:image:alt","content":"Aria A: mecanica la BAC. Un corp pe un plan înclinat, cu forțele care acționează asupra lui."}]
+f:["$","meta","18",{"name":"twitter:image:type","content":"image/png"}]
+10:["$","meta","19",{"name":"twitter:image:width","content":"1200"}]
+11:["$","meta","20",{"name":"twitter:image:height","content":"630"}]
+12:["$","link","21",{"rel":"icon","href":"/bac-mecanica/icon.svg?icon.37_xk56sfm30f.svg","sizes":"any","type":"image/svg+xml"}]
+13:["$","link","22",{"rel":"apple-touch-icon","href":"/bac-mecanica/apple-icon.png?4f9bbfe8fb9d5d70","type":"image/png","sizes":"180x180"}]
+14:["$","$L1e","23",{}]
+15:["$","meta",null,{"name":"next-size-adjust","content":""}]
+17:["$","$1","c",{"children":[null,["$","$L1f",null,{"parallelRouterKey":"children","template":["$","$L20",null,{}]}]]}]
+1a:["$","$1","c",{"children":[null,["$","$L1f",null,{"parallelRouterKey":"children","template":["$","$L20",null,{}]}]]}]
+1d:true
+7:300
+7:C
+1c:0
+16:"$undefined"
+18:"$undefined"
+1b:"$undefined"
+6:"$undefined"

@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+Disallow: /progres
+Disallow: /cont
+Disallow: /azi
+
+Sitemap: https://calinnedelcu.github.io/bac-mecanica/sitemap.xml

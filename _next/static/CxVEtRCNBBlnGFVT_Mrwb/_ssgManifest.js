@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fexerseaza\u002Fprobleme\u002F[id]","\u002Finvata\u002F[capitol]","\u002Finvata\u002F[capitol]\u002F[pas]","\u002Fpwa\u002F[icon]","\u002Fsprint\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

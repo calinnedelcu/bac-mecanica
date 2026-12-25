@@ -1,0 +1,48 @@
+1:"$Sreact.fragment"
+2:I[22016,["/bac-mecanica/_next/static/chunks/23gy81t9hz7cu.js","/bac-mecanica/_next/static/chunks/45a1pafsmzgzi.js","/bac-mecanica/_next/static/chunks/0dw8g5z1z8qq5.js","/bac-mecanica/_next/static/chunks/3jiuq7cxb0u56.js","/bac-mecanica/_next/static/chunks/1f6zlvuu0iwof.js","/bac-mecanica/_next/static/chunks/1gkipukfujegh.js","/bac-mecanica/_next/static/chunks/2oeozen39-5tl.js"],""]
+3:"$Sreact.suspense"
+4:I[74623,["/bac-mecanica/_next/static/chunks/23gy81t9hz7cu.js","/bac-mecanica/_next/static/chunks/45a1pafsmzgzi.js","/bac-mecanica/_next/static/chunks/0dw8g5z1z8qq5.js","/bac-mecanica/_next/static/chunks/3jiuq7cxb0u56.js","/bac-mecanica/_next/static/chunks/1f6zlvuu0iwof.js","/bac-mecanica/_next/static/chunks/1gkipukfujegh.js","/bac-mecanica/_next/static/chunks/2oeozen39-5tl.js"],"RandomQuiz"]
+5:I[74623,["/bac-mecanica/_next/static/chunks/23gy81t9hz7cu.js","/bac-mecanica/_next/static/chunks/45a1pafsmzgzi.js","/bac-mecanica/_next/static/chunks/0dw8g5z1z8qq5.js","/bac-mecanica/_next/static/chunks/3jiuq7cxb0u56.js","/bac-mecanica/_next/static/chunks/1f6zlvuu0iwof.js","/bac-mecanica/_next/static/chunks/1gkipukfujegh.js","/bac-mecanica/_next/static/chunks/2oeozen39-5tl.js"],"RandomQuizFromUrl"]
+6:I[97367,["/bac-mecanica/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+a:I[97367,["/bac-mecanica/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+b:I[97367,["/bac-mecanica/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+9:X
+25:X
+25:C
+0:{"buildId":"CxVEtRCNBBlnGFVT_Mrwb","data":[{"rsc":["$","$1","c",{"children":[[["$","header",null,{"className":"relative overflow-hidden border-b border-line","children":[["$","div",null,{"aria-hidden":"true","className":"bg-grid fade-grid absolute inset-0 opacity-70"}],["$","div",null,{"className":"relative mx-auto max-w-[1180px] px-5 pb-8 pt-6 md:pb-12 md:pt-12 lg:grid lg:grid-cols-[1fr_340px] lg:items-center lg:gap-12 lg:py-10","children":[["$","div",null,{"className":"min-w-0","children":[["$","p",null,{"className":"eyebrow","children":["$","$L2",null,{"href":"/exerseaza","className":"-my-2 inline-flex min-h-11 items-center text-text-2 no-underline hover:text-accent","children":"← Exersează"}]}],["$","h1",null,{"className":"display mt-2 max-w-3xl text-[clamp(2.1rem,4.2vw,3.1rem)] font-semibold leading-[1.05]","children":"Subiectul I"}],["$","div",null,{"className":"mt-3 max-w-2xl text-[1.05rem] leading-relaxed text-text-2 md:mt-4 md:text-[1.08rem]","children":"Cinci grile, câte 3 puncte, tot sau nimic."}],"$undefined"]}],["$","div",null,{"aria-hidden":"true","className":"hidden lg:block","children":["$","div",null,{"aria-hidden":"true","className":"desen-grafic ","children":["$","svg",null,{"viewBox":"0 0 360 252","width":"100%","style":{"maxWidth":413.99999999999994,"display":"block","marginInline":"auto"},"role":"img","aria-label":"Viteza în funcție de timp, v în m/s, t în s. linie prin 3 puncte","className":"pl ","children":[["$","path",null,{"d":"M75.8 30V212M103.6 30V212M131.4 30V212M159.2 30V212M187.0 30V212M214.8 30V212M242.6 30V212M270.4 30V212M298.2 30V212M326.0 30V212M48.0 193.8H326M48.0 175.6H326M48.0 157.4H326M48.0 139.2H326M48.0 121.0H326M48.0 102.8H326M48.0 84.6H326M48.0 66.4H326M48.0 48.2H326M48.0 30.0H326","className":"pl-grid"}],[["$","path","ar0",{"d":"M48.0 212.0L48.0 174.1L172.1 60.3L296.2 60.3L296.2 212.0Z","className":"pl-area"}]],["$","line",null,{"x1":48,"y1":212,"x2":340,"y2":212,"className":"pl-axis"}],["$","line",null,{"x1":48,"y1":212,"x2":48,"y2":16,"className":"pl-axis"}],["$","path",null,{"d":"M346 212l-8 -3.5v7z","className":"pl-axis-head"}],["$","path",null,{"d":"M48 10l-3.5 8h7z","className":"pl-axis-head"}],["$","text",null,{"x":57,"y":16,"textAnchor":"start","dominantBaseline":"middle","className":"pl-axis-label","fontSize":13,"children":[["$","tspan","0",{"fontStyle":"italic","children":"v"}],["$","tspan","1",{"fontStyle":"normal","children":" "}],["$","tspan","2",{"fontStyle":"normal","children":"(m/s)"}]]}],["$","text",null,{"x":348,"y":243,"textAnchor":"end","dominantBaseline":"middle","className":"pl-axis-label pl-halo","fontSize":13,"children":[["$","tspan","0",{"fontStyle":"italic","children":"t"}],["$","tspan","1",{"fontStyle":"normal","children":" "}],["$","tspan","2",{"fontStyle":"normal","children":"(s)"}]]}],[["$","path","c0",{"d":"M48.0 174.1L172.1 60.3L296.2 60.3","className":"pl-curve pl-pencil"}]],[],["$","text",null,{"x":42,"y":226,"textAnchor":"end","className":"pl-tick pl-halo","fontSize":12,"children":"O"}],[],[],[],[],"$undefined",[],[null],[["$","text","al0",{"x":186.4271978021978,"y":147.10416666666669,"textAnchor":"middle","dominantBaseline":"middle","className":"pl-curve-label","fontSize":12.5,"children":[["$","tspan","0",{"fontStyle":"italic","children":"d"}]]}]]]}]}]}]]}]]}],["$","div",null,{"className":"mx-auto max-w-[1180px] px-5 py-8 md:py-10","children":["$","$3",null,{"fallback":["$","$L4",null,{}],"children":["$","$L5",null,{}]}]}]],[["$","script","script-0",{"src":"/bac-mecanica/_next/static/chunks/3jiuq7cxb0u56.js","async":true}],["$","script","script-1",{"src":"/bac-mecanica/_next/static/chunks/1f6zlvuu0iwof.js","async":true}],["$","script","script-2",{"src":"/bac-mecanica/_next/static/chunks/1gkipukfujegh.js","async":true}],["$","script","script-3",{"src":"/bac-mecanica/_next/static/chunks/2oeozen39-5tl.js","async":true}]],["$","$L6",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":"$@8","staleTime":"$9","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$La",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f5f4f0"}]]}],["$","div",null,{"hidden":true,"children":["$","$Lb",null,{"children":["$","$3",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Subiectul I · Aria A"}],["$","meta","1",{"name":"description","content":"Cinci grile de mecanică în ordinea din lucrare, cu explicații pentru fiecare variantă greșită."}],["$","link","2",{"rel":"manifest","href":"/bac-mecanica/manifest.webmanifest"}],"$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20"]}]}]}],"$L21"]}],"isPartial":"$@22","staleTime":"$9","varyParams":null},{"rsc":"$L23","isPartial":"$@24","staleTime":"$9","varyParams":"$25"},{"rsc":"$L26","isPartial":"$@27","staleTime":"$9","varyParams":"$25"}],"isUpgradeableISRFallback":false,"a":"$@28","rootVaryParams":null,"needsRuntimeRequest":"$@29"}
+2a:I[27201,["/bac-mecanica/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+2b:I[39756,["/bac-mecanica/_next/static/chunks/3fntmmi971322.js"],"default"]
+2c:I[37457,["/bac-mecanica/_next/static/chunks/3fntmmi971322.js"],"default"]
+7:null
+c:["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}]
+d:["$","meta","4",{"name":"apple-mobile-web-app-title","content":"Aria A"}]
+e:["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}]
+f:["$","meta","6",{"property":"og:title","content":"Subiectul I · Aria A"}]
+10:["$","meta","7",{"property":"og:description","content":"Cinci grile de mecanică în ordinea din lucrare, cu explicații pentru fiecare variantă greșită."}]
+11:["$","meta","8",{"property":"og:image","content":"https://calinnedelcu.github.io/bac-mecanica/opengraph-image.png?e72cd01232510dc0"}]
+12:["$","meta","9",{"property":"og:image:type","content":"image/png"}]
+13:["$","meta","10",{"property":"og:image:width","content":"1200"}]
+14:["$","meta","11",{"property":"og:image:height","content":"630"}]
+15:["$","meta","12",{"property":"og:image:alt","content":"Aria A: mecanica la BAC. Un corp pe un plan înclinat, cu forțele care acționează asupra lui."}]
+16:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+17:["$","meta","14",{"name":"twitter:title","content":"Subiectul I · Aria A"}]
+18:["$","meta","15",{"name":"twitter:description","content":"Cinci grile de mecanică în ordinea din lucrare, cu explicații pentru fiecare variantă greșită."}]
+19:["$","meta","16",{"name":"twitter:image","content":"https://calinnedelcu.github.io/bac-mecanica/opengraph-image.png?e72cd01232510dc0"}]
+1a:["$","meta","17",{"name":"twitter:image:alt","content":"Aria A: mecanica la BAC. Un corp pe un plan înclinat, cu forțele care acționează asupra lui."}]
+1b:["$","meta","18",{"name":"twitter:image:type","content":"image/png"}]
+1c:["$","meta","19",{"name":"twitter:image:width","content":"1200"}]
+1d:["$","meta","20",{"name":"twitter:image:height","content":"630"}]
+1e:["$","link","21",{"rel":"icon","href":"/bac-mecanica/icon.svg?icon.37_xk56sfm30f.svg","sizes":"any","type":"image/svg+xml"}]
+1f:["$","link","22",{"rel":"apple-touch-icon","href":"/bac-mecanica/apple-icon.png?4f9bbfe8fb9d5d70","type":"image/png","sizes":"180x180"}]
+20:["$","$L2a","23",{}]
+21:["$","meta",null,{"name":"next-size-adjust","content":""}]
+23:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+26:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+29:true
+9:300
+9:C
+28:0
+22:"$undefined"
+24:"$undefined"
+27:"$undefined"
+8:"$undefined"
